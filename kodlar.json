@@ -1,0 +1,34 @@
+{
+ "codes": [
+  {
+   "h": "41b2e82834192a3448136c28dc887a6d962f8f36b087eba49673c3c3aaa91b6c",
+   "boncuk": 10000,
+   "reuse": true
+  },
+  {
+   "h": "6c23372c21f9cce4f36efdbfff7351ea1bc38512c2a6603a74f02889d170ce46",
+   "boncuk": 500,
+   "reuse": false
+  },
+  {
+   "h": "82705721dcf12422694509985dbd84f076493253acb4233615bd318419a64872",
+   "boncuk": 500,
+   "reuse": false
+  },
+  {
+   "h": "380cd72c1fdf4ac65d8c80d1b7b12e9076c898bf50ad8d803d61406a4cb69c35",
+   "boncuk": 500,
+   "reuse": false
+  },
+  {
+   "h": "388ce6f73eab5517d2166c075fc26a0d8176d21f4bc235184e9d8a21c7422319",
+   "boncuk": 500,
+   "reuse": false
+  },
+  {
+   "h": "41e4b951fdcd1e58e94ac7f8c026f386a83516447b5aec56985a1052b42004ba",
+   "boncuk": 500,
+   "reuse": false
+  }
+ ]
+}
